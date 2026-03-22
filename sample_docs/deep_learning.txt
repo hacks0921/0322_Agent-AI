@@ -1,0 +1,37 @@
+딥러닝 기초 가이드
+
+딥러닝(Deep Learning)은 인공 신경망을 기반으로 한 머신러닝의 하위 분야입니다.
+여러 층(Layer)으로 구성된 신경망을 통해 데이터의 복잡한 패턴과 표현을 자동으로 학습합니다.
+
+인공신경망(ANN) 기초:
+뉴런(Neuron)은 입력값에 가중치(Weight)를 곱하고 편향(Bias)을 더한 뒤 활성화 함수를 적용합니다.
+활성화 함수로는 ReLU, Sigmoid, Tanh, Softmax 등이 있으며, 현재는 ReLU가 가장 많이 사용됩니다.
+역전파(Backpropagation) 알고리즘을 통해 오차를 역방향으로 전파하며 가중치를 업데이트합니다.
+경사하강법(Gradient Descent)과 그 변형인 SGD, Adam, RMSprop 등의 최적화 알고리즘을 사용합니다.
+
+합성곱 신경망(CNN):
+CNN은 이미지 처리에 특화된 신경망 구조입니다.
+합성곱 층(Convolutional Layer)은 필터를 사용하여 이미지의 특징을 추출합니다.
+풀링 층(Pooling Layer)은 특징 맵의 크기를 줄여 계산량을 감소시킵니다.
+VGGNet, ResNet, Inception, EfficientNet 등의 유명한 CNN 아키텍처가 있습니다.
+객체 탐지(Object Detection), 이미지 분할(Segmentation), 스타일 전이(Style Transfer) 등에 활용됩니다.
+
+순환 신경망(RNN):
+RNN은 시퀀스 데이터 처리에 적합한 구조입니다.
+LSTM(Long Short-Term Memory)은 장기 의존성 문제를 해결하기 위해 게이트 메커니즘을 도입했습니다.
+GRU(Gated Recurrent Unit)는 LSTM을 간소화한 구조로, 더 적은 파라미터로 유사한 성능을 냅니다.
+자연어 처리, 시계열 예측, 음성 인식 등에 활용됩니다.
+
+트랜스포머(Transformer):
+트랜스포머는 Self-Attention 메커니즘을 기반으로 한 아키텍처입니다.
+기존 RNN의 순차적 처리 한계를 극복하고 병렬 처리가 가능합니다.
+BERT는 양방향 인코더로 문맥을 이해하는 데 탁월한 성능을 보입니다.
+GPT 시리즈는 디코더 기반으로 텍스트 생성에 뛰어난 성능을 보여줍니다.
+현재 대부분의 대형 언어 모델(LLM)은 트랜스포머 아키텍처를 기반으로 합니다.
+
+RAG(Retrieval-Augmented Generation):
+RAG는 검색 증강 생성 기술로, LLM의 한계를 보완합니다.
+LLM이 학습하지 않은 최신 정보나 도메인 특화 정보를 외부 지식 베이스에서 검색하여 활용합니다.
+문서를 청크(Chunk)로 나누고, 벡터 임베딩으로 변환하여 벡터 데이터베이스에 저장합니다.
+사용자 질문이 들어오면 유사한 문서 청크를 검색하고, 이를 컨텍스트로 LLM에 전달하여 답변을 생성합니다.
+환각(Hallucination) 현상을 줄이고, 출처를 명시할 수 있어 신뢰성 있는 답변을 제공합니다.
